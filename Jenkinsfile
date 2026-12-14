@@ -7,7 +7,7 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
+        stage('Hello from my updated Jenkinsfile') {
             steps {
                 echo 'Repository files are in the Jenkins workspace.'
                 sh 'pwd'
